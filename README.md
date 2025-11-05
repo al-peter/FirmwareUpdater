@@ -67,5 +67,12 @@ Supported forms (the app normalizes/percent-encodes as needed):
 
 ---
 
+## Prepare the Orange Pi
+
+- if /usr/sbin/wfb_server does not exist
+sudo /usr/bin/install -d -m 0777 /usr/sbin/wfb_server
+- if /usr/sbin/wfb_server already exists
+sudo chmod -R 0777 /usr/sbin/wfb_server
+
 
 
