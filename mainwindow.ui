@@ -1,0 +1,862 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>958</width>
+    <height>503</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="font">
+   <font>
+    <family>Consolas</family>
+    <pointsize>8</pointsize>
+    <italic>false</italic>
+    <bold>false</bold>
+    <strikeout>false</strikeout>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+  background-color:#1e1d23;
+  color:#e8e8f0;
+  selection-background-color:#3b82f6;
+  selection-color:#ffffff;
+}
+QFrame[frameShape=&quot;1&quot;] {
+  border:1px solid #2c2b31;
+  border-radius:8px;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QWidget" name="layoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>170</y>
+      <width>935</width>
+      <height>281</height>
+     </rect>
+    </property>
+    <layout class="QHBoxLayout" name="horizontalLayout_2">
+     <item>
+      <layout class="QVBoxLayout" name="verticalLayout_3">
+       <item>
+        <widget class="QLabel" name="label75">
+         <property name="styleSheet">
+          <string notr="true">QTabWidget::pane { border:1px solid #2c2b31; border-radius:8px; }
+QTabBar::tab {
+  background:#2a2930; color:#cfcfe4; padding:6px 12px;
+  border:1px solid #3a3941; border-bottom:none; border-top-left-radius:6px; border-top-right-radius:6px;
+}
+QTabBar::tab:selected { background:#34323a; }
+QTabBar::tab:hover    { background:#3a3840; }</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="text">
+          <string>75</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="labelConnectionStatus75">
+         <property name="styleSheet">
+          <string notr="true">  border: 1px solid rgb(224, 229, 236);
+  border-radius: 8px;</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::NoFrame</enum>
+         </property>
+         <property name="text">
+          <string>Checking for connection...</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="WfbVersion75">
+         <property name="styleSheet">
+          <string notr="true">/* base view */
+QLabel#WfbVersion75, QLabel#WfbVersion100, QLabel#WfbVersion125, QLabel#WfbVersion185 {
+  color: #cfcfe4;
+  background-color:#24232a;
+  border:1px solid #3a3941;
+  border-radius:8px;
+  padding:4px 8px;
+}
+
+/* found version */
+QLabel#WfbVersion75[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion100[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion125[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion185[hasVersion=&quot;true&quot;] {
+  border-color:#5aa0ff;
+  box-shadow: inset 0 0 0 9999px rgba(90,160,255,0.07);
+}
+
+/* version not found “---” */
+QLabel#WfbVersion75[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion100[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion125[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion185[hasVersion=&quot;false&quot;] {
+  color:#9aa0a6;
+  border-color:#2e2d35;
+}</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="text">
+          <string>LoadedFirmware ...</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="Update75">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="cursor">
+          <cursorShape>PointingHandCursor</cursorShape>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+background-color:#2a2930;
+color:#e8e8f0;
+border:1px solid #3a3941;
+border-radius:8px;
+padding:6px 12px;
+}
+QPushButton:hover   {
+background-color: #3a3740;     
+border-color: #5a5963;
+color: #e8e8f0;}
+QPushButton:pressed {
+background-color: #26252b;
+border-color: #4a4952;
+color: #e8e8f0;}
+QPushButton:disabled{
+background-color: #232229;
+color: #777a80;
+border-color: #2e2d35; }
+QPushButton:focus{
+border-color: #8c8296;  }</string>
+         </property>
+         <property name="text">
+          <string>Update</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="verticalLayout_4">
+       <item>
+        <widget class="QLabel" name="label100">
+         <property name="styleSheet">
+          <string notr="true">QTabWidget::pane { border:1px solid #2c2b31; border-radius:8px; }
+QTabBar::tab {
+  background:#2a2930; color:#cfcfe4; padding:6px 12px;
+  border:1px solid #3a3941; border-bottom:none; border-top-left-radius:6px; border-top-right-radius:6px;
+}
+QTabBar::tab:selected { background:#34323a; }
+QTabBar::tab:hover    { background:#3a3840; }</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="text">
+          <string>100</string>
+         </property>
+         <property name="textFormat">
+          <enum>Qt::AutoText</enum>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="labelConnectionStatus100">
+         <property name="styleSheet">
+          <string notr="true">  border: 1px solid rgb(224, 229, 236);
+  border-radius: 8px;</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Box</enum>
+         </property>
+         <property name="text">
+          <string>Checking for connection...</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="WfbVersion100">
+         <property name="styleSheet">
+          <string notr="true">/* base view */
+QLabel#WfbVersion75, QLabel#WfbVersion100, QLabel#WfbVersion125, QLabel#WfbVersion185 {
+  color: #cfcfe4;
+  background-color:#24232a;
+  border:1px solid #3a3941;
+  border-radius:8px;
+  padding:4px 8px;
+}
+
+/* found version */
+QLabel#WfbVersion75[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion100[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion125[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion185[hasVersion=&quot;true&quot;] {
+  border-color:#5aa0ff;
+  box-shadow: inset 0 0 0 9999px rgba(90,160,255,0.07);
+}
+
+/* version not found “---” */
+QLabel#WfbVersion75[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion100[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion125[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion185[hasVersion=&quot;false&quot;] {
+  color:#9aa0a6;
+  border-color:#2e2d35;
+}</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="text">
+          <string>LoadedFirmware ...</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="Update100">
+         <property name="cursor">
+          <cursorShape>PointingHandCursor</cursorShape>
+         </property>
+         <property name="mouseTracking">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+background-color:#2a2930;
+color:#e8e8f0;
+border:1px solid #3a3941;
+border-radius:8px;
+padding:6px 12px;
+}
+QPushButton:hover   {
+background-color: #3a3740;     
+border-color: #5a5963;
+color: #e8e8f0;}
+QPushButton:pressed {
+background-color: #26252b;
+border-color: #4a4952;
+color: #e8e8f0;}
+QPushButton:disabled{
+background-color: #232229;
+color: #777a80;
+border-color: #2e2d35; }
+QPushButton:focus{
+border-color: #8c8296;  }</string>
+         </property>
+         <property name="text">
+          <string>Update</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="verticalLayout_5">
+       <item>
+        <widget class="QLabel" name="label125">
+         <property name="styleSheet">
+          <string notr="true">QTabWidget::pane { border:1px solid #2c2b31; border-radius:8px; }
+QTabBar::tab {
+  background:#2a2930; color:#cfcfe4; padding:6px 12px;
+  border:1px solid #3a3941; border-bottom:none; border-top-left-radius:6px; border-top-right-radius:6px;
+}
+QTabBar::tab:selected { background:#34323a; }
+QTabBar::tab:hover    { background:#3a3840; }</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="text">
+          <string>125</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="labelConnectionStatus125">
+         <property name="enabled">
+          <bool>true</bool>
+         </property>
+         <property name="autoFillBackground">
+          <bool>false</bool>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">  border: 1px solid rgb(224, 229, 236);
+  border-radius: 8px;</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Box</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Plain</enum>
+         </property>
+         <property name="text">
+          <string>Checking for connection...</string>
+         </property>
+         <property name="scaledContents">
+          <bool>false</bool>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="WfbVersion125">
+         <property name="styleSheet">
+          <string notr="true">/* base view */
+QLabel#WfbVersion75, QLabel#WfbVersion100, QLabel#WfbVersion125, QLabel#WfbVersion185 {
+  color: #cfcfe4;
+  background-color:#24232a;
+  border:1px solid #3a3941;
+  border-radius:8px;
+  padding:4px 8px;
+}
+
+/* found version */
+QLabel#WfbVersion75[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion100[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion125[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion185[hasVersion=&quot;true&quot;] {
+  border-color:#5aa0ff;
+  box-shadow: inset 0 0 0 9999px rgba(90,160,255,0.07);
+}
+
+/* version not found “---” */
+QLabel#WfbVersion75[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion100[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion125[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion185[hasVersion=&quot;false&quot;] {
+  color:#9aa0a6;
+  border-color:#2e2d35;
+}</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="text">
+          <string>LoadedFirmware ...</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="Update125">
+         <property name="cursor">
+          <cursorShape>PointingHandCursor</cursorShape>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+background-color:#2a2930;
+color:#e8e8f0;
+border:1px solid #3a3941;
+border-radius:8px;
+padding:6px 12px;
+}
+QPushButton:hover   {
+background-color: #3a3740;     
+border-color: #5a5963;
+color: #e8e8f0;}
+QPushButton:pressed {
+background-color: #26252b;
+border-color: #4a4952;
+color: #e8e8f0;}
+QPushButton:disabled{
+background-color: #232229;
+color: #777a80;
+border-color: #2e2d35; }
+QPushButton:focus{
+border-color: #8c8296;  }</string>
+         </property>
+         <property name="text">
+          <string>Update</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="verticalLayout_6">
+       <item>
+        <widget class="QLabel" name="label185">
+         <property name="autoFillBackground">
+          <bool>false</bool>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QTabWidget::pane { border:1px solid #2c2b31; border-radius:8px; }
+QTabBar::tab {
+  background:#2a2930; color:#cfcfe4; padding:6px 12px;
+  border:1px solid #3a3941; border-bottom:none; border-top-left-radius:6px; border-top-right-radius:6px;
+}
+QTabBar::tab:selected { background:#34323a; }
+QTabBar::tab:hover    { background:#3a3840; }</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="text">
+          <string>185</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="labelConnectionStatus185">
+         <property name="autoFillBackground">
+          <bool>false</bool>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">  border: 1px solid rgb(224, 229, 236);
+  border-radius: 8px;</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Box</enum>
+         </property>
+         <property name="text">
+          <string>Checking for connection...</string>
+         </property>
+         <property name="textFormat">
+          <enum>Qt::AutoText</enum>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="WfbVersion185">
+         <property name="styleSheet">
+          <string notr="true">/* base view */
+QLabel#WfbVersion75, QLabel#WfbVersion100, QLabel#WfbVersion125, QLabel#WfbVersion185 {
+  color: #cfcfe4;
+  background-color:#24232a;
+  border:1px solid #3a3941;
+  border-radius:8px;
+  padding:4px 8px;
+}
+
+/* found version */
+QLabel#WfbVersion75[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion100[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion125[hasVersion=&quot;true&quot;],
+QLabel#WfbVersion185[hasVersion=&quot;true&quot;] {
+  border-color:#5aa0ff;
+  box-shadow: inset 0 0 0 9999px rgba(90,160,255,0.07);
+}
+
+/* version not found “---” */
+QLabel#WfbVersion75[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion100[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion125[hasVersion=&quot;false&quot;],
+QLabel#WfbVersion185[hasVersion=&quot;false&quot;] {
+  color:#9aa0a6;
+  border-color:#2e2d35;
+}</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="text">
+          <string>Loaded Firmware ...</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="Update185">
+         <property name="cursor">
+          <cursorShape>PointingHandCursor</cursorShape>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+background-color:#2a2930;
+color:#e8e8f0;
+border:1px solid #3a3941;
+border-radius:8px;
+padding:6px 12px;
+}
+QPushButton:hover   {
+background-color: #3a3740;     
+border-color: #5a5963;
+color: #e8e8f0;}
+QPushButton:pressed {
+background-color: #26252b;
+border-color: #4a4952;
+color: #e8e8f0;}
+QPushButton:disabled{
+background-color: #232229;
+color: #777a80;
+border-color: #2e2d35; }
+QPushButton:focus{
+border-color: #8c8296;  }</string>
+         </property>
+         <property name="text">
+          <string>Update</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QWidget" name="layoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>261</width>
+      <height>77</height>
+     </rect>
+    </property>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <item>
+      <layout class="QHBoxLayout" name="horizontalLayout">
+       <item>
+        <widget class="QLabel" name="FtpUrlLable">
+         <property name="font">
+          <font>
+           <family>Consolas</family>
+           <pointsize>9</pointsize>
+           <italic>false</italic>
+           <bold>true</bold>
+           <underline>false</underline>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel { color:#e6e6ee; }
+QLabel#muted { color:#9aa0a6; }</string>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Plain</enum>
+         </property>
+         <property name="text">
+          <string>Firmware URL:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="firmwareUrl">
+         <property name="styleSheet">
+          <string notr="true">QLineEdit, QPlainTextEdit, QTextEdit, QSpinBox, QDoubleSpinBox, QComboBox, QDateTimeEdit {
+  background-color:#2a2930;
+  border:1px solid #3a3941;
+  border-radius:6px;
+  padding:4px 6px;
+}
+QLineEdit:focus, QPlainTextEdit:focus, QTextEdit:focus,
+QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus, QDateTimeEdit:focus {
+  border-color:#5aa0ff; outline: none;
+}
+QLineEdit:disabled { color:#8b8f97; background-color:#232229; border-color:#2e2d35; }
+QLineEdit::placeholder { color:#8b8f97; }</string>
+         </property>
+         <property name="text">
+          <string>ftps://188.245.248.238:9957/test_p/main</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QPushButton" name="DownloadFirmware">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="cursor">
+        <cursorShape>PointingHandCursor</cursorShape>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton {
+background-color:#2a2930;
+color:#e8e8f0;
+border:1px solid #3a3941;
+border-radius:8px;
+padding:6px 12px;
+}
+QPushButton:hover   {
+background-color: #3a3740;     
+border-color: #5a5963;
+color: #e8e8f0;}
+QPushButton:pressed {
+background-color: #26252b;
+border-color: #4a4952;
+color: #e8e8f0;}
+QPushButton:disabled{
+background-color: #232229;
+color: #777a80;
+border-color: #2e2d35; }
+QPushButton:focus{
+border-color: #8c8296;  }</string>
+       </property>
+       <property name="text">
+        <string>Download Wfb Firmware</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QPushButton" name="sendFile">
+    <property name="geometry">
+     <rect>
+      <x>340</x>
+      <y>50</y>
+      <width>151</width>
+      <height>34</height>
+     </rect>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+background-color:#2a2930;
+color:#e8e8f0;
+border:1px solid #3a3941;
+border-radius:8px;
+padding:6px 12px;
+}
+QPushButton:hover   {
+background-color: #3a3740;     
+border-color: #5a5963;
+color: #e8e8f0;}
+QPushButton:pressed {
+background-color: #26252b;
+border-color: #4a4952;
+color: #e8e8f0;}
+QPushButton:disabled{
+background-color: #232229;
+color: #777a80;
+border-color: #2e2d35; }
+QPushButton:focus{
+border-color: #8c8296;  }</string>
+    </property>
+    <property name="text">
+     <string>Send File on Board</string>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="progressBar">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>90</y>
+      <width>111</width>
+      <height>23</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+  background:#232229; border:1px solid #3a3941; border-radius:6px; text-align:center; padding:1px;
+  color:#cfcfe4;
+}
+QProgressBar::chunk { background:#22c55e; border-radius:6px; }</string>
+    </property>
+    <property name="value">
+     <number>24</number>
+    </property>
+   </widget>
+   <widget class="QLabel" name="progressLabel">
+    <property name="geometry">
+     <rect>
+      <x>130</x>
+      <y>90</y>
+      <width>161</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QStatusBar {background: #1e1d23; color: #a7acb1; }
+QToolTip { background:#2a2930; color:#e8e8f0; border:1px solid #3a3941; }</string>
+    </property>
+    <property name="text">
+     <string>TextLabel</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="cancelDownload">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>120</y>
+      <width>259</width>
+      <height>34</height>
+     </rect>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+background-color:#2a2930;
+color:#e8e8f0;
+border:1px solid #3a3941;
+border-radius:8px;
+padding:6px 12px;
+}
+QPushButton:hover   {
+background-color: #3a3740;     
+border-color: #5a5963;
+color: #e8e8f0;}
+QPushButton:pressed {
+background-color: #26252b;
+border-color: #4a4952;
+color: #e8e8f0;}
+QPushButton:disabled{
+background-color: #232229;
+color: #777a80;
+border-color: #2e2d35; }
+QPushButton:focus{
+border-color: #8c8296;  }</string>
+    </property>
+    <property name="text">
+     <string>Cancel Downloading</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="MAVtargetLabel">
+    <property name="geometry">
+     <rect>
+      <x>440</x>
+      <y>10</y>
+      <width>211</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Consolas</family>
+      <pointsize>9</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="focusPolicy">
+     <enum>Qt::NoFocus</enum>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel#MAVtargetLabel {
+  background: #1f2025;                 
+  border: 1px solid #34333a;
+  color: #e8e8f0;
+  border-radius: 10px;                  
+  padding: 2px 10px;
+  min-height: 22px;
+  qproperty-alignment: AlignVCenter;    
+  font-family: &quot;Consolas&quot;,&quot;Lucida Console&quot;,monospace;
+}
+
+QLabel#HBLabel[state=&quot;ok&quot;], QLabel#HBLabel[state=&quot;lost&quot;] { padding: 2px 8px; border-radius: 10px; font-weight: 600; border:1px solid #3a3941; min-height: 22px; } QLabel#HBLabel[state=&quot;ok&quot;] { color:#10b981; background:rgba(16,185,129,0.12); border-color:rgba(16,185,129,0.35); } QLabel#HBLabel[state=&quot;lost&quot;] { color:#f87171; background:rgba(248,113,113,0.12); border-color:rgba(248,113,113,0.35);} QLabel#sepBullet { color:#6b7280; padding:0 6px; min-width:10px; qproperty-alignment: 'AlignVCenter | AlignHCenter'; }</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>310</x>
+      <y>10</y>
+      <width>121</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <italic>false</italic>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel#MAVtargetLabel {
+  background:#24232a;
+  border:1px solid #3a3941;
+  border-radius:8px;
+  padding:4px 8px;
+  color:#e8e8f0;
+  min-height: 22px;
+}
+</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::NoFrame</enum>
+    </property>
+    <property name="text">
+     <string>       MAVLink target: </string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>958</width>
+     <height>25</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
